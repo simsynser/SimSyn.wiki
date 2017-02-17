@@ -50,9 +50,9 @@ For this type of data-linked simulation, larger computational overhead is to be 
 
  <pre>ALTER TABLE 'table name' ADD COLUMN gid BIGSERIAL PRIMARY KEY;</pre>
 
-Note: Name of primary key (gid) is obligatory! Moreover, readable data types are constrained to integer and double precision type.
+Note: Please stick to the name 'gid' as primary key. Moreover, readable data types are constrained to integer and double precision type.
 
-In order to convert other data types to integer or double precision, use the following SQL statement.
+In order to convert existing PostgreSQL tables to integer or double precision, use the following SQL statement.
 
  <pre>ALTER TABLE 'table name' ALTER COLUMN 'column name' TYPE 'new data type' USING 'column name'::'new data type';</pre>
 
