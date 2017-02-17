@@ -30,7 +30,7 @@ For this type of data-linked simulation, larger computational overhead is to be 
 
 ## 4. Data upload
 
-In the following sections the upload of data to PostgreSQL is described in detail. Other methods for uploading data may lead to the same results. Though  ----
+In the following sections the upload of spatial and non-spatial data to PostgreSQL is described in detail. It should be noted that other methods for uploading data may lead to the same results. Nevertheless, the procedures suggested are recommended as they proved to work flawlessly.  
 
 ### 4.1 Create an empty database
 
