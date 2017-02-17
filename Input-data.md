@@ -56,4 +56,14 @@ In order to convert existing PostgreSQL tables to integer or double precision, u
 
  <pre>ALTER TABLE 'table name' ALTER COLUMN 'column name' TYPE 'new data type' USING 'column name'::'new data type';</pre>
 
+### 4.3 Upload Shapefiles to a database
+
+Before geospatial data can be loaded to a PostgreSQl database folder, PostGIS needs to be enabled in each individual database you want to use it in. In order to enable PostGIS open the database folder and run the following SQL statement.
+
+ <pre>CREATE EXTENSION postgis;</pre>
+
+Once PostGIS is enabled shp2pgsql command line functions can be used for uploading data (see [cheatsheet](http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg)). The following example demonstrates the upload of a shapefile named ‘hyde_alcc_ssm’ to a table named ‘hyde_alcc’ in database ‘Hyde’. 
+Note: Run Windows Command Prompt as administrator!
+
+
 
