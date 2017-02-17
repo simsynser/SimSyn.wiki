@@ -27,3 +27,33 @@ As an additional functionality, SDL may optionally be equipped with a simulation
 In some instances combinations of SDL and TSL are required. In cases where SDL and TSL are assigned to a VENSM model, the time series are duplicated and assigned to every single run of the SDL. SDL and TSL may refer to the same or different database tables. 
 
 For this type of data-linked simulation, larger computational overhead is to be expected (see also section 10).
+
+## 4. Data upload
+
+### 4.1 Create an empty database
+
+ * Open pgAdmin III
+ * Right-click the ‘Databases folder’ in the ‘Object browser’ window, 
+ * Select ‘new database…’ and assign a name to the new database. 
+ * Switch to ‘definition’ tab and select ‘postgres’ as a template. 
+
+### 4.2 Upload Excel spreadsheet data to a database
+
+ * Make sure that point (‘.’) is set as decimal digit in Excel. 
+ * Copy data columns (data only, no column name) from Excel table to an Editor textfile (.txt). 
+ * Create an empty table and define the required number of columns in PostgreSQL by running the following line in the SQL query window of pgAdmin III.
+
+ *CREATE TABLE <table name> (<column name1> double precision, <column name2> double precision,…);*
+
+ * Once the empty table is created right-click the new table in the ‘Object browser’ window and select ‘Import’. Browse for the textfile and import. 
+ * Finish the data upload by adding a primary key to the table. Use the following line.
+
+ *ALTER TABLE <table name> ADD COLUMN gid BIGSERIAL PRIMARY KEY;*
+
+Note: Name of primary key (gid) is obligatory! Moreover, readable data types are constrained to integer and double precision type.
+
+In order to convert other data types to integer or double precision, use the following SQL statement.
+
+ *ALTER TABLE <table name> ALTER COLUMN <column name> TYPE <new data type> USING <column name>::<new data type>;*
+
+
