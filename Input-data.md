@@ -4,5 +4,6 @@ At the moment ‘time-series data links’, ‘subscripting data links’ as wel
 
 A subscripting data link (SDL) is used to run one VENSIM simulation for every row parameter in a database table separately. A table with multiple SDLs is used to assign more than one parameter to every independent simulation run (Fig. 1; A).
 
+
 ![Fig. 1](https://github.com/simsynser/SimSyn/blob/master/Images/Figure1.jpg)
 **Fig. 1.** *A) Database table with two subscripting data links (SDL); B) Database table with two time series links (TSL)*
