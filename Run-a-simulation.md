@@ -4,5 +4,5 @@ Once the system is setup and data is loaded to the database, SimSyn simulations 
 
  1. Connect one or multiple database tables by specifying respective database parameters.
  2. Browse for a VENSIM model and load it to SimSyn.
- 3. Add data link(s) and define their use as ‘Time Series’ ([TSL](https://github.com/simsynser/SimSyn/wiki/Input-data)) or ‘Subscript’ ([SDL](https://github.com/simsynser/SimSyn/wiki/Input-data#Header2)). Time may optionally be defined for [Time-dependent subscripting links](https://github.com/simsynser/SimSyn/wiki/Input-data).
+ 3. Add data link(s) and define their use as ‘Time Series’ ([TSL](https://github.com/simsynser/SimSyn/wiki/Input-data)) or ‘Subscript’ ([SDL](https://github.com/simsynser/SimSyn/wiki/Input-data#Header3)). Time may optionally be defined for [Time-dependent subscripting links](https://github.com/simsynser/SimSyn/wiki/Input-data).
  4. Run the simulation.
