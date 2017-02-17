@@ -1,10 +1,10 @@
-## 3.Structure of input data
+# Structure of input data
 
 Before SymSyn simulations can be performed, input data needs to be prepared. The required structure of input data depends on the purpose of the model. SimSyn provides different data link types to implement variant types of simulations.  
 
 A data link is a link of a Vensim model element to a database table column. At the moment **subscripting data links (SDL)**, **time-series data links (TSL)** as well as **time-dependent subscripting links** and **combinations of SDL and TSL** are supported. 
 
-### 3.1 Subscripting data links (SDL)
+### Subscripting data links (SDL)
 
 SDL enable creating multiple instances of a Vensim model. This  may be used for spatial simulations or to run and compare thousands of alternative model parametrizations (e.g. sensitivity analyses, scenario runs etc).
 
@@ -14,32 +14,32 @@ A SDL is used to link a Vensim constant to a database table column and run one i
 ![Fig. 1](https://github.com/simsynser/SimSyn/blob/master/images/DataStructure.jpg)
 **Fig. 1.** *Left) Database table with two subscripting data links (SDL); Right) Database table with two time series links (TSL)*
 
-### 3.2 Time-series data links (TSL)
+### Time-series data links (TSL)
 
 A TSL is used to assign database table columns as time series to Vensim variables (Fig. 1; B). Multiple TSL of a single or of multiple database tables may be assigned to a VENSIM model. 
 
-### 3.3 Time-dependent subscripting links
+### Time-dependent subscripting links
 
 As an additional functionality, SDL may optionally be equipped with a simulation timestamp (see also section 6). For instance, a first SDL may be assigned to the initial simulation time 0 of a VENSIM variable element and a second SDL may be assigned to a final time step 100 of the same VENSIM variable. SimSyn linearly interpolates between the first and the second SDL values in the course of its integration.
 
-### 3.4 Combinations of SDL and TSL
+### Combinations of SDL and TSL
 
 In some instances combinations of SDL and TSL are required. In cases where SDL and TSL are assigned to a VENSM model, the time series are duplicated and assigned to every single run of the SDL. SDL and TSL may refer to the same or different database tables. 
 
 For this type of data-linked simulation, larger computational overhead is to be expected (see also section 10).
 
-## 4. Data upload
+# Data upload
 
 In the following sections the upload of spatial and non-spatial data to PostgreSQL is described in detail. It should be noted that other methods for uploading data may lead to the same results. Nevertheless, the procedures suggested are recommended as they proved to work flawlessly.  
 
-### 4.1 Create an empty database
+### Create an empty database
 
  * Open pgAdmin III
  * Right-click the ‘Databases folder’ in the ‘Object browser’ window. 
  * Select ‘new database…’ and assign a name to the new database. 
  * Switch to ‘definition’ tab and select ‘postgres’ as a template. 
 
-### 4.2 Upload Excel spreadsheet data to a database
+### Upload Excel spreadsheet data to a database
 
  * Make sure that point (‘.’) is set as decimal digit in Excel. 
  * Copy data columns (data only, no column name) from Excel table to an Editor textfile (.txt). 
@@ -58,7 +58,7 @@ In order to convert existing PostgreSQL tables to integer or double precision, u
 
  <pre>ALTER TABLE 'table name' ALTER COLUMN 'column name' TYPE 'new data type' USING 'column name'::'new data type';</pre>
 
-### 4.3 Upload Shapefiles to a database
+### Upload Shapefiles to a database
 
 Before geospatial data can be loaded to a PostgreSQL database folder, PostGIS needs to be enabled in each individual database you want to use it in. In order to enable PostGIS open the database folder and run the following SQL statement.
 
@@ -74,5 +74,5 @@ PostGIS differentiates between Polygon and Multipolygon, Shapefile does not. Cap
 
 Note: Readable data types are constrained to integer and double precision type (see also section 4.2). Moreover, do not alter the geometry column name. Otherwise SimSyn will report an error to the log-file (‘SimSynEXE/SimSyn.exe.log’).
 
-[Start of page](#3.structure-of-input-data)
+[Start of page](#structure-of-input-data)
 
