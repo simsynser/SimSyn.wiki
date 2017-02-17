@@ -9,3 +9,11 @@ A subscripting data link (SDL) is used to run one VENSIM simulation for every ro
 
 
 A time-series data link (TSL) is used to assign a database table column as time dependent variable to a variable element of a VENSIM model (Fig. 1; B). Multiple TSLs of single or multiple database tables may be assigned to a single VENSIM model. 
+
+### Time dependent subscripting
+
+As an additional functionality, SDLs may optionally be equipped with a simulation timestamp (see also section 6). For instance, a first SDL may be assigned to the initial simulation time 0 of a VENSIM variable element and a second SDL may be assigned to a final time step 100 of the same VENSIM variable. SimSyn linearly interpolates between the first and the second SDL values in the course of its integration.
+
+### Combinations of SDL and TSL
+
+In some instances combinations of SDL and TSL are required. In cases where SDLs and TSLs are assigned to a VENSM model, the time series are duplicated and assigned to every single run of the SDL. SDLs and TSLs may refer to the same or different database tables. For this type of data-linked simulation, larger computational overhead is to be expected (see also section 10).
