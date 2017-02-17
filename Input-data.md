@@ -43,7 +43,7 @@ For this type of data-linked simulation, larger computational overhead is to be 
  * Copy data columns (data only, no column name) from Excel table to an Editor textfile (.txt). 
  * Create an empty table and define the required number of columns in PostgreSQL by running the following line in the SQL query window of pgAdmin III.
 
- <pre>*CREATE TABLE <table name> (<column name1> double precision, <column name2> double precision,…);*</pre>
+ <pre>CREATE TABLE <table name> (<column name1> double precision, <column name2> double precision,…);</pre>
 
  * Once the empty table is created right-click the new table in the ‘Object browser’ window and select ‘Import’. Browse for the textfile and import. 
  * Finish the data upload by adding a primary key to the table. Use the following line.
