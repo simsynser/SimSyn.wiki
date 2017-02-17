@@ -1,4 +1,4 @@
-## 3. Structure of input data
+## 3. Structure input data
 
 Before SymSyn simulations can be performed, input data needs to be prepared. The required structure of input data depends on the modeling intent and associated data link types.  
 
