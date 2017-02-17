@@ -15,7 +15,7 @@ The following setup is recommended to guarantee flawless interaction of componen
 
  * Enable Stack Building
 
- * Under 'Spatial Extensions' select PostGIS 2.1.8 (64bit) (this is optional in case spatial simulations are planned
+ * Under 'Spatial Extensions' select PostGIS 2.1.8 (64bit) (optional)
 
  * If PostGIS is installed:
 
