@@ -20,7 +20,7 @@ A TSL is used to assign database table columns as time series to Vensim variable
 
 ### Time-dependent subscripting links
 
-As an additional functionality, SDL may optionally be equipped with a simulation timestamp (see also section 6). For instance, a first SDL may be assigned to the initial simulation time 0 of a VENSIM variable element and a second SDL may be assigned to a final time step 100 of the same VENSIM variable. SimSyn linearly interpolates between the first and the second SDL values in the course of its integration.
+As an additional functionality, SDL may optionally be equipped with a simulation timestamp (see also section ['Run a simulation'](https://github.com/simsynser/SimSyn/wiki/Run-a-simulation)). For instance, a first SDL may be assigned to the initial simulation time 0 of a VENSIM variable element and a second SDL may be assigned to a final time step 100 of the same VENSIM variable. SimSyn linearly interpolates between the first and the second SDL values in the course of its integration.
 
 ### Combinations of SDL and TSL
 
