@@ -65,5 +65,5 @@ Before geospatial data can be loaded to a PostgreSQL database folder, PostGIS ne
 Once PostGIS is enabled shp2pgsql command line functions can be used for uploading data (see [cheatsheet](http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg)). The following example demonstrates the upload of a shapefile named ‘hyde_alcc_ssm’ to a table named ‘hyde_alcc’ in database ‘Hyde’. 
 Note: Run Windows Command Prompt as administrator!
 
-
+![Fig. 2](https://github.com/simsynser/SimSyn/blob/master/images/CMD.png)
 
