@@ -26,7 +26,7 @@ As an additional functionality, SDL may optionally be equipped with a simulation
 
 In some instances combinations of SDL and TSL are required. In cases where SDL and TSL are assigned to a VENSM model, the time series are duplicated and assigned to every single run of the SDL. SDL and TSL may refer to the same or different database tables. 
 
-For this type of data-linked simulation, larger computational overhead is to be expected (see also section 10).
+For this type of data-linked simulation, larger computational overhead is to be expected (see also section ['Software performance'](https://github.com/simsynser/SimSyn/wiki/Software-performance)).
 
 # Data upload
 
