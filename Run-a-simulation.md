@@ -8,6 +8,6 @@ Once the system is setup and data is loaded to the database, SimSyn simulations 
 ![Fig. 3](https://github.com/simsynser/SimSyn/blob/master/images/GUI.png)
 **Fig. 3.** *SimSyn Interface*
 
-In the example above (see Fig. 3) a model of teacher’s unemployment is loaded to SimSyn. The table column ‘num’ of database table named ‘num_students’ is linked as subscript to a VENSIM model variable named students_overall. In this way, 100 simulations (one for every row in column ‘num’) were run (see results in Fig. 5). Simulation outputs are written to the same database. The output table name is ‘sim_out’ per default.
+In the example above (see Fig. 3) a model of teacher’s unemployment is loaded to SimSyn. The table column ‘num’ of database table named ‘num_students’ is linked as subscript to a VENSIM model variable named students_overall. In this way, 100 simulations (one for every row in column ‘num’) were run. [Simulation outputs](https://github.com/simsynser/SimSyn/wiki/Interpret-and-query-outputs) are written to the same database. The output table name is ‘sim_out’ per default.
 
 The use of multiple data links is exemplified in [Neuwirth (2017)](https://github.com/simsynser/SimSyn/wiki/References). 
