@@ -5,7 +5,7 @@ Download the folder ‘SimSynEXE’ to an appropriate program file directory. Op
 
 ## 2. Setup the system for SimSyn
 
-So far functioning test were run for VENSIM PLE 6.4, PostgreSQL 9.4.10 and PostGIS 2.1.8 on Windows 7 64bit. SimSyn may also run with other versions on other operating systems. You are very welcome to share your experiences with me. Please contact me per [email](!christian.neuwirth@lmu.de!).
+So far functioning test were run for VENSIM PLE 6.4, PostgreSQL 9.4.10 and PostGIS 2.1.8 on Windows 7 64bit. SimSyn may also run with other versions on other operating systems. You are very welcome to share your experiences with me. Please contact me per ![email](christian.neuwirth@lmu.de).
 
 The following setup is recommended to guarantee flawless interaction of components:
 
