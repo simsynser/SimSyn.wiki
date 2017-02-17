@@ -54,6 +54,6 @@ Note: Name of primary key (gid) is obligatory! Moreover, readable data types are
 
 In order to convert other data types to integer or double precision, use the following SQL statement.
 
- <pre>ALTER TABLE 'table name' ALTER COLUMN 'column name' TYPE 'new data type' USING 'column name'::'new data type';</pre>
+  <pre>ALTER TABLE 'table name' ALTER COLUMN 'column name' TYPE 'new data type' USING 'column name'::'new data type';</pre>
 
 
