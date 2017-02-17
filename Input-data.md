@@ -62,8 +62,14 @@ Before geospatial data can be loaded to a PostgreSQL database folder, PostGIS ne
 
  <pre>CREATE EXTENSION postgis;</pre>
 
-Once PostGIS is enabled shp2pgsql command line functions can be used for uploading data (see [cheatsheet](http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg)). The following example demonstrates the upload of a shapefile named ‘hyde_alcc_ssm’ to a table named ‘hyde_alcc’ in database ‘Hyde’. 
+Once PostGIS is enabled shp2pgsql command line functions can be used for uploading data (see [cheatsheet](http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg)). The following example (Fig. 2) demonstrates the upload of a shapefile named ‘hyde_alcc_ssm’ to a table named ‘hyde_alcc’ in database ‘Hyde’. 
 Note: Run Windows Command Prompt as administrator!
 
 ![Fig. 2](https://github.com/simsynser/SimSyn/blob/master/images/CMD.png)
 **Fig. 2.** *Shapefile upload using Windows Command Prompt and shp2pgsql*
+
+ * PostGIS differentiates between Polygon and Multipolygon, Shapefile does not. Capital Letter –S is used to force upload as single polygon Instead of Multipolygon. 
+ * The EPSG number 4326 stands for the world geodetic reference system WGS84. 
+
+Note: Readable data types are constrained to integer and double precision type. Moreover, do not alter the geometry column name. Otherwise SimSyn will report an error to the log-file (‘SimSynEXE/SimSyn.exe.log’).
+
