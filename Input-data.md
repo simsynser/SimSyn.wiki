@@ -1,12 +1,14 @@
 ## 3. Structure input data
 
-Before SymSyn simulations can be performed, input data needs to be prepared. The required structure of input data depends on the modeling intent and associated data link types.  
+Before SymSyn simulations can be performed, input data needs to be prepared. The required structure of input data depends on the purpose of the model. SimSyn provides different data link types to implement variant types of simulations.  
 
-At the moment **subscripting data links (SDL)**, **time-series data links (TSL)** as well as combinations of these links are supported. A data link is a link of a Vensim model element to a database table column.
+A data link is a link of a Vensim model element to a database table column. At the moment **subscripting data links (SDL)**, **time-series data links (TSL)** as well as **time-dependent subscripting links** and **combinations of SDL and TSL** are supported. 
 
-### 3.1 Model duplication using SDL (e.g. spatial simulations, sensitivity or scenario runs)
+### 3.1 Subscripting data links
 
-A **subscripting data link (SDL)** is used to link a Vensim constant to a database table column and run one independent simulation for every row value in this column. Multiple SDLs may be defined to link more than one constant to every independent simulation run (Fig. 1; A). 
+SDL enable creating multiple instances of a Vensim model. This  may be used for spatial simulations or to run and compare thousands of alternative model parametrizations (e.g. sensitivity analyses, scenario runs etc).
+
+A SDL is used to link a Vensim constant to a database table column and run one independent simulation for every row value in this column. Multiple SDLs may be defined to link more than one constant to every independent simulation run (Fig. 1; A). 
 
 
 ![Fig. 1](https://github.com/simsynser/SimSyn/blob/master/Images/Figure1.jpg)
