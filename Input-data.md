@@ -58,7 +58,7 @@ In order to convert existing PostgreSQL tables to integer or double precision, u
 
 ### 4.3 Upload Shapefiles to a database
 
-Before geospatial data can be loaded to a PostgreSQl database folder, PostGIS needs to be enabled in each individual database you want to use it in. In order to enable PostGIS open the database folder and run the following SQL statement.
+Before geospatial data can be loaded to a PostgreSQL database folder, PostGIS needs to be enabled in each individual database you want to use it in. In order to enable PostGIS open the database folder and run the following SQL statement.
 
  <pre>CREATE EXTENSION postgis;</pre>
 
