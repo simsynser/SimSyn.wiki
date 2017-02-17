@@ -33,7 +33,7 @@ For this type of data-linked simulation, larger computational overhead is to be 
 ### 4.1 Create an empty database
 
  * Open pgAdmin III
- * Right-click the ‘Databases folder’ in the ‘Object browser’ window, 
+ * Right-click the ‘Databases folder’ in the ‘Object browser’ window. 
  * Select ‘new database…’ and assign a name to the new database. 
  * Switch to ‘definition’ tab and select ‘postgres’ as a template. 
 
@@ -41,7 +41,7 @@ For this type of data-linked simulation, larger computational overhead is to be 
 
  * Make sure that point (‘.’) is set as decimal digit in Excel. 
  * Copy data columns (data only, no column name) from Excel table to an Editor textfile (.txt). 
- * Create an empty table and define the required number of columns in PostgreSQL by running the following line in the SQL query window of pgAdmin III.
+ * Create an empty table and define the required columns in PostgreSQL by running the following line in the SQL query window of pgAdmin III.
 
  <pre>CREATE TABLE 'table name' ('column name1' double precision, 'column name2' double precision,…);</pre>
 
