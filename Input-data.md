@@ -72,7 +72,7 @@ Note: Run Windows Command Prompt as administrator!
 
 PostGIS differentiates between Polygon and Multipolygon, Shapefile does not. Capital Letter –S is used to force upload as single polygon Instead of Multipolygon. The EPSG number 4326 stands for the world geodetic reference system WGS84. 
 
-Note: Readable data types are constrained to integer and double precision type (see also section 4.2). Moreover, do not alter the geometry column name. Otherwise SimSyn will report an error to the log-file (‘SimSynEXE/SimSyn.exe.log’).
+Note: Readable data types are constrained to integer and double precision type (see also section [Upload Excel spreadsheet data to a database](upload-excel-spreadsheet-data-to-a-database)). Moreover, do not alter the geometry column name. Otherwise SimSyn will report an error to the log-file (‘SimSynEXE/SimSyn.exe.log’).
 
 
 
