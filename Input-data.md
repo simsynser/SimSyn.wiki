@@ -74,5 +74,5 @@ PostGIS differentiates between Polygon and Multipolygon, Shapefile does not. Cap
 
 Note: Readable data types are constrained to integer and double precision type (see also section 4.2). Moreover, do not alter the geometry column name. Otherwise SimSyn will report an error to the log-file (‘SimSynEXE/SimSyn.exe.log’).
 
-[Start of page](#3. Structure of input data)
+[Start of page](...#3. Structure of input data)
 
