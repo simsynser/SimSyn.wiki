@@ -12,7 +12,7 @@ A SDL is used to link a Vensim constant to a database table column and run one i
 
 
 ![Fig. 1](https://github.com/simsynser/SimSyn/blob/master/images/DataStructure.jpg)
-**Fig. 1.** *A) Database table with two subscripting data links (SDL); B) Database table with two time series links (TSL)*
+**Fig. 1.** *Left) Database table with two subscripting data links (SDL); Right) Database table with two time series links (TSL)*
 
 ### 3.2 Time-series data links (TSL)
 
