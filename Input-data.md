@@ -48,12 +48,12 @@ For this type of data-linked simulation, larger computational overhead is to be 
  * Once the empty table is created right-click the new table in the ‘Object browser’ window and select ‘Import’. Browse for the textfile and import. 
  * Finish the data upload by adding a primary key to the table. Use the following line.
 
- *ALTER TABLE <table name> ADD COLUMN gid BIGSERIAL PRIMARY KEY;*
+ <pre>ALTER TABLE 'table name' ADD COLUMN gid BIGSERIAL PRIMARY KEY;</pre>
 
 Note: Name of primary key (gid) is obligatory! Moreover, readable data types are constrained to integer and double precision type.
 
 In order to convert other data types to integer or double precision, use the following SQL statement.
 
- *ALTER TABLE <table name> ALTER COLUMN <column name> TYPE <new data type> USING <column name>::<new data type>;*
+ <pre>ALTER TABLE 'table name' ALTER COLUMN 'column name' TYPE 'new data type' USING 'column name'::'new data type';</pre>
 
 
