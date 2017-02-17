@@ -30,6 +30,8 @@ For this type of data-linked simulation, larger computational overhead is to be 
 
 ## 4. Data upload
 
+In the following sections the upload of data to PostgreSQL is described in detail. Other methods for uploading data may lead to the same results. Though  ----
+
 ### 4.1 Create an empty database
 
  * Open pgAdmin III
