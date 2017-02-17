@@ -1,14 +1,18 @@
 ## Structure of input data
+
 At the moment ‘time-series data links’, ‘subscripting data links’ as well as combinations of these links are supported. A data link is a link of a Vensim model element to a database table column.
 
-A **subscripting data link (SDL)** is used to assign a Vensim constant to a database table column and run one independent simulation for every row value in this column. Multiple SDLs may be defined to assign more than one constant to every independent simulation run (Fig. 1; A). 
+### Model duplication - Subscripting data links
+
+A **subscripting data link (SDL)** is used to link a Vensim constant to a database table column and run one independent simulation for every row value in this column. Multiple SDLs may be defined to link more than one constant to every independent simulation run (Fig. 1; A). 
 
 
 ![Fig. 1](https://github.com/simsynser/SimSyn/blob/master/Images/Figure1.jpg)
 **Fig. 1.** *A) Database table with two subscripting data links (SDL); B) Database table with two time series links (TSL)*
 
+### Time series - Time-series data links
 
-A time-series data link (TSL) is used to assign a database table column as time dependent variable to a variable element of a VENSIM model (Fig. 1; B). Multiple TSLs of single or multiple database tables may be assigned to a single VENSIM model. 
+A time-series data link (TSL) is used to assign database table columns as time series to Vensim variables (Fig. 1; B). Multiple TSLs of a single or of multiple database tables may be assigned to a single VENSIM model. 
 
 ### Time dependent subscripting
 
