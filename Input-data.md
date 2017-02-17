@@ -7,3 +7,6 @@ A subscripting data link (SDL) is used to run one VENSIM simulation for every ro
 
 ![Fig. 1](https://github.com/simsynser/SimSyn/blob/master/Images/Figure1.jpg)
 **Fig. 1.** *A) Database table with two subscripting data links (SDL); B) Database table with two time series links (TSL)*
+
+
+A time-series data link (TSL) is used to assign a database table column as time dependent variable to a variable element of a VENSIM model (Fig. 1; B). Multiple TSLs of single or multiple database tables may be assigned to a single VENSIM model. 
