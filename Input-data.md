@@ -1,3 +1,4 @@
+[create an anchor](#anchors-in-markdown)
 (##3.-Structure-of-input-data)
 
 Before SymSyn simulations can be performed, input data needs to be prepared. The required structure of input data depends on the purpose of the model. SimSyn provides different data link types to implement variant types of simulations.  
