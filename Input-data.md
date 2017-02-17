@@ -11,7 +11,7 @@ SDL enable creating multiple instances of a Vensim model. This  may be used for 
 A SDL is used to link a Vensim constant to a database table column and run one independent simulation for every row value in this column. Multiple SDLs may be defined to link more than one constant to every independent simulation run (Fig. 1; A). 
 
 
-![Fig. 1](https://github.com/simsynser/SimSyn/blob/master/Images/Figure1.jpg)
+![Fig. 1](https://github.com/simsynser/SimSyn/blob/master/images/DataStructure.jpg)
 **Fig. 1.** *A) Database table with two subscripting data links (SDL); B) Database table with two time series links (TSL)*
 
 ### 3.2 Time-series data links (TSL)
