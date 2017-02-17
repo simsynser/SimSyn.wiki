@@ -66,4 +66,4 @@ Once PostGIS is enabled shp2pgsql command line functions can be used for uploadi
 Note: Run Windows Command Prompt as administrator!
 
 ![Fig. 2](https://github.com/simsynser/SimSyn/blob/master/images/CMD.png)
-
+**Fig. 2.** *Shapefile upload using Windows Command Prompt and shp2pgsql*
