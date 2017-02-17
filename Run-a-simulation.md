@@ -1,4 +1,4 @@
-## 5. Initialize and run a simulation
+# Initialize and run a simulation
 
 Once the system is setup and data is loaded to the database, SimSyn simulations are initialized and run in four simple steps:
 
