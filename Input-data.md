@@ -4,7 +4,7 @@ Before SymSyn simulations can be performed, input data needs to be prepared. The
 
 A data link is a link of a Vensim model element to a database table column. At the moment **subscripting data links (SDL)**, **time-series data links (TSL)** as well as **time-dependent subscripting links** and **combinations of SDL and TSL** are supported. 
 
-### Subscripting data links (SDL)
+### Subscripting data links
 
 SDL enable creating multiple instances of a Vensim model. This  may be used for spatial simulations or to run and compare thousands of alternative model parametrizations (e.g. sensitivity analyses, scenario runs etc).
 
@@ -14,7 +14,7 @@ A SDL is used to link a Vensim constant to a database table column and run one i
 ![Fig. 1](https://github.com/simsynser/SimSyn/blob/master/images/DataStructure.jpg)
 **Fig. 1.** *Left) Database table with two subscripting data links (SDL); Right) Database table with two time series links (TSL)*
 
-### Time-series data links (TSL)
+### Time series data links
 
 A TSL is used to assign database table columns as time series to Vensim variables (Fig. 1; B). Multiple TSL of a single or of multiple database tables may be assigned to a VENSIM model. 
 
