@@ -1,4 +1,7 @@
-## 5. The SimSyn GUI
+## 5. Initialize and run a simulation
 
-## 6. Initialize and run a simulation
+Once the system is setup and data is loaded to the database, SimSyn simulations are initialized and run in four simple steps:
 
+ 1. Connect one or multiple database tables by specifying respective database parameters.
+ 2. Browse for a VENSIM model and load it to SimSyn.
+ 3. Add data link(s) and define their use as ‘Time Series’ ([TSL]()) or ‘Subscript’ ([SDL]()). Time may optionally be defined for time-dependent SDLs (see also section 4.1).
