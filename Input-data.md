@@ -1,4 +1,4 @@
-## 3. Structure of input data
+## Structure of input data
 
 Before SymSyn simulations can be performed, input data needs to be prepared. The required structure of input data depends on the purpose of the model. SimSyn provides different data link types to implement variant types of simulations.  
 
@@ -74,5 +74,5 @@ PostGIS differentiates between Polygon and Multipolygon, Shapefile does not. Cap
 
 Note: Readable data types are constrained to integer and double precision type (see also section 4.2). Moreover, do not alter the geometry column name. Otherwise SimSyn will report an error to the log-file (‘SimSynEXE/SimSyn.exe.log’).
 
-[Start of page](#3.-structure-of-input-data)
+[Start of page](#structure-of-input-data)
 
