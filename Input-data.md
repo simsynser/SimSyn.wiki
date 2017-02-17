@@ -1,4 +1,4 @@
-# Structure of input data
+## Structure of input data
 
 At the moment ‘time-series data links’, ‘subscripting data links’ as well as combinations of these links are supported. A data link is a link of a VENSIM variable element to a database table column.
 
