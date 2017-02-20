@@ -7,8 +7,8 @@ Parsing errors are probably the most frequently occuring problems with SimSyn. T
 
 Here is a list of problems observed so far:
 
-|Type|Wrong|Right|Explanation|
-|----|-----|-----|-----------|
+| Type | Wrong | Right | Explanation| 
+|------|-------|-------|------------|
 
 ## Uncaught errors
 
