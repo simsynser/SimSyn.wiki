@@ -26,11 +26,15 @@ e.g. to select the first 100 rows. Then go to File/Export on the menu bar. Outpu
 
 ## Query and export spatial outputs
 
-Provided spatial input data is involved, ‘sim_out’ will have a geometry column and can be exported as a shapefile. However, before the export, data needs to be reduced from three to two dimensions. In other words, a time slice of the space-time cube is created using the following SQL statements (see also Fig. 6):
+Provided spatial input data is involved, ‘sim_out’ will have a geometry column and can be exported as a shapefile. However, before the export, data needs to be reduced from three to two dimensions. In other words, a time slice of the space-time cube is extracted using the following SQL statements (see also Fig. 6):
 
 <pre>ALTER TABLE sim_out ADD COLUMN time_snapshot double precision;</pre>
 
 <pre>UPDATE sim_out SET time_snapshot = carbon_in_biomass[1000];</pre>
 
-In this example, first a column named ‘time_snapshot’ is added to ‘sim_out’. Then the new column is populated with simulation results of a specific table column (in this example an output named ‘carbon_in_biomass’) at time step 1000.  
+In this example, first a column named ‘time_snapshot’ is added to table ‘sim_out’. Then the new column is populated with simulation results of a table column ‘carbon_in_biomass’ at time step 1000. In this way time step 1000 is extracted to a new table column.
+
+After that table 'sim_out' can be exported as shapefile using ‘[pgsql2shp]’(http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg).
+
+
 
