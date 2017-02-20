@@ -4,4 +4,4 @@
 ###[4. Interpret and query outputs](https://github.com/simsynser/SimSyn/wiki/Interpret-and-query-outputs)
 ###[5. Error handling](https://github.com/simsynser/SimSyn/wiki/Error-handling)
 ###[6. Software performance](https://github.com/simsynser/SimSyn/wiki/Software-performance)
-###[7. References]()
+###[7. References](https://github.com/simsynser/SimSyn/wiki/References)
