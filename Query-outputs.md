@@ -34,7 +34,7 @@ Provided spatial input data is involved, ‘sim_out’ will have a geometry colu
 
 In this example, first a column named ‘time_snapshot’ is added to table ‘sim_out’. Then the new column is populated with simulation results of a table column ‘carbon_in_biomass’ at time step 1000. In this way time step 1000 is extracted to a new table column.
 
-After that table 'sim_out' can be exported as shapefile using ‘[pgsql2shp]’(http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg).
+After that table 'sim_out' can be exported as shapefile using [‘pgsql2shp’](http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg).
 
 ![Fig. 7](https://github.com/simsynser/SimSyn/blob/master/images/CMD2.png)
 **Fig. 7.** *Export of a time slice as shapefile using pgsql12shp in the Windows command prompt*
