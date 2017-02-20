@@ -15,11 +15,11 @@ Rows of input and output tables are related one-to-one. For this reason the prim
 
 ## Recommendations for querying and exporting output data
 
-To export results from PostgreSQL to a spreadsheet, select data to be exported by using an SQL statement like:
+To export results from PostgreSQL to a spreadsheet, select data to be exported by using an SQL statement like
 
 <pre>SELECT * FROM sim_out WHERE gid <= 100;</pre>
 
-- e.g. to select the first 100 rows. Then go to File/Export on the menu bar. Output files (csv or dat) can be edited and visualized using conventional spreadsheet software (see Fig. 5).
+e.g. to select the first 100 rows. Then go to File/Export on the menu bar. Output files (csv or dat) can be edited and visualized using conventional spreadsheet software (see Fig. 5).
 
 
 
