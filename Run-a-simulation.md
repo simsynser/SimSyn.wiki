@@ -18,5 +18,5 @@ The output table ‘sim_out’ is overwritten by subsequent simulation runs. Sim
 
 <pre>DROP TABLE sim_out;</pre>
 
-In order to avoid overwriting, the export of ‘sim_out’ to file is recommended (see also [Query outputs]()).
+In order to avoid overwriting, the export of ‘sim_out’ to file is recommended (see also [Query outputs](https://github.com/simsynser/SimSyn/wiki/Query-outputs)).
 
