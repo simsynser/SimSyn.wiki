@@ -17,3 +17,5 @@ Rows of input and output tables are related one-to-one. For this reason the prim
 
 To export results from PostgreSQL to a spreadsheet, select data to be exported by using an SQL statement like:
 
+<pre>SELECT * FROM sim_out WHERE gid <= 100;</pre>
+
