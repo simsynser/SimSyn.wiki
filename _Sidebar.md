@@ -1,4 +1,4 @@
-##1. Installation
+[###1. Installation](https://github.com/simsynser/SimSyn/wiki/Installation)
 ##2. Input data
 ##3. Run a simulation
 ##4. Interpret and query outputs
