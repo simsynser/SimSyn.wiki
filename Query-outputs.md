@@ -21,5 +21,9 @@ To export results from PostgreSQL to a spreadsheet, select data to be exported b
 
 e.g. to select the first 100 rows. Then go to File/Export on the menu bar. Output files (csv or dat) can be edited and visualized using conventional spreadsheet software (see Fig. 5).
 
+![Fig. 5](https://github.com/simsynser/SimSyn/blob/master/images/TeacherUnemployment.bmp)
+**Fig. 5.** *Sensitivity of teacher unemployment against variations in numbers of students*
+
+
 
 
