@@ -5,7 +5,7 @@ One table column is created for every stock in the Vensim model. Also delays are
 If a [SDL](https://github.com/simsynser/SimSyn/wiki/Input-data#subscripting-data-links) is involved in the simulation, one row of type array (PostgreSQL type ‘real[]’) is created for every instance of a simulation run. The array index corresponds to the time step of the simulation (see Fig. 4, Left).
 
 ![Fig. 4](https://github.com/simsynser/SimSyn/blob/master/images/OutputDataStructure.jpg)
-**Fig. 4.** *Left: Output table, [SDL](https://github.com/simsynser/SimSyn/wiki/Input-data#subscripting-data-links) involved; Right: Output table, [TSL](https://github.com/simsynser/SimSyn/wiki/Input-data#time-series-data-links) only*
+**Fig. 4.** *Left: Output table 'sim_out', [SDL](https://github.com/simsynser/SimSyn/wiki/Input-data#subscripting-data-links) involved; Right: Output table 'sim_out', [TSL](https://github.com/simsynser/SimSyn/wiki/Input-data#time-series-data-links) only*
 
 If only [TSL](https://github.com/simsynser/SimSyn/wiki/Input-data#time-series-data-links) are used in a simulation, one dataset row (of PostgreSQL type ‘numeric’) is created for every time step in the simulation (Fig. 4, Right).
 
