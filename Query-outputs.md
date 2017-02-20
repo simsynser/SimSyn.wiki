@@ -42,7 +42,7 @@ After that table 'sim_out' can be exported as shapefile using [‘pgsql2shp’](
 ![Fig. 7](https://github.com/simsynser/SimSyn/blob/master/images/CMD2.png)
 **Fig. 7.** *Export of a time slice as shapefile using pgsql12shp in the Windows command prompt*
 
-The example above demonstrates the export of the output table named ‘sim _out’ from database ‘Hyde’ which is located on a local machine with username ‘postgres’ and password ‘0420842’ to a shapefile named ‘out.shp’. Note: Run Windows Command Prompt as administrator!
+The example in Fig. 7 demonstrates the export of the output table named ‘sim _out’ from database ‘Hyde’ which is located on a local machine with username ‘postgres’ and password ‘0420842’ to a shapefile named ‘out.shp’. Note: Run Windows Command Prompt as administrator!
 
 
 
