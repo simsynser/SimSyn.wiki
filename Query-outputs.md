@@ -8,3 +8,7 @@ If a [SDL](https://github.com/simsynser/SimSyn/wiki/Input-data#subscripting-data
 **Fig. 4.** *Left: Output table, [SDL](https://github.com/simsynser/SimSyn/wiki/Input-data#subscripting-data-links) involved; Right: Output table, [TSL](https://github.com/simsynser/SimSyn/wiki/Input-data#time-series-data-links) only*
 
 If only [TSL](https://github.com/simsynser/SimSyn/wiki/Input-data#time-series-data-links) are used in a simulation, one dataset row (of PostgreSQL type ‘numeric’) is created for every time step in the simulation (Fig. 4, Right).
+
+## Matching of input and output tables
+
+Rows of input and output tables are related one-to-one. For this reason the primary key (‘gid’) of the input table is also copied as a foreign key to the output table (see Fig. 4). This is intended to simplify data querying.
