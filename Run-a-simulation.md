@@ -14,9 +14,9 @@ The use of multiple data links is exemplified in [Neuwirth (2017)](https://githu
 
 # Re-run simulations
 
-The output table ‘sim_out’ is overwritten by subsequent simulation runs. SimSyn prompts users to push the ‘Reset Button’ to clear outputs of a previous run. Alternatively the output table may be deleted manually in PostgreSQl using the following line in the SQL query window of pgAdmin III.
+The output table ‘sim_out’ is overwritten by subsequent simulation runs. SimSyn prompts users to push the ‘Reset Button’ to clear outputs of a previous run. Alternatively the output table may be deleted manually in PostgreSQL using the following line in the SQL query window of pgAdmin III.
 
-DROP TABLE sim_out;
+<pre>DROP TABLE sim_out;</pre>
 
 In order to avoid overwriting, the export of ‘sim_out’ to file is recommended (see also [Query outputs]()).
 
