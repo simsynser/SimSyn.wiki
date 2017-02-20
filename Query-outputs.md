@@ -13,7 +13,7 @@ If only [TSL](https://github.com/simsynser/SimSyn/wiki/Input-data#time-series-da
 
 Rows of input and output tables are related one-to-one. For this reason the primary key (‘gid’) of the input table is also copied as a foreign key to the output table (see Fig. 4). This is intended to simplify data querying.
 
-## Recommendations for querying and exporting output data
+## Query and export [TSL](https://github.com/simsynser/SimSyn/wiki/Input-data#time-series-data-links) data
 
 To export results from PostgreSQL to a spreadsheet, select data to be exported by using an SQL statement like
 
