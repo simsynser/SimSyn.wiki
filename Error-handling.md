@@ -1,5 +1,5 @@
 SimSyn is in an initiale stage of development. So far little time has been spent on testing software functionality.
-Please report any issues, bugs and weird or unexpected software behavior per [e-mail](). I really appreciate your help.   
+Please report any issues, bugs and weird or unexpected software behavior per [e-mail](https://github.com/simsynser). I really appreciate your help.   
 
 ## Parsing Errors
 
