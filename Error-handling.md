@@ -1,1 +1,10 @@
-bla
+SimSyn is in an initiale stage of development. So far little time has been spent on testing software functionality.
+Please report any issues, bugs and weird or unexpected software behavior per [e-mail](). I really appreciate your help.   
+
+## Parsing Errors
+
+
+
+## Uncaught errors
+
+Not every exception could be caught by an error message. In case of a runtime error, however, an error message is reported in a log-file which is created by the system once the application is closed. The log-file named ‘SimSyn.exe.log’ is located in the SimSynEXE folder and may give precious information on how to tackle this problem.
