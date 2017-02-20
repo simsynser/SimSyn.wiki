@@ -19,3 +19,7 @@ To export results from PostgreSQL to a spreadsheet, select data to be exported b
 
 <pre>SELECT * FROM sim_out WHERE gid <= 100;</pre>
 
+- e.g. to select the first 100 rows. Then go to File/Export on the menu bar. Output files (csv or dat) can be edited and visualized using conventional spreadsheet software (see Fig. 5).
+
+
+
