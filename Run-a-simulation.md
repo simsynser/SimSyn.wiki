@@ -1,4 +1,4 @@
-Once the [system is set up]() and [data is loaded]() to the database, SimSyn simulations are initialized and run in four simple steps:
+Once the [system is set up](https://github.com/simsynser/SimSyn/wiki/Installation) and [data is loaded](https://github.com/simsynser/SimSyn/wiki/Input-data) to the database, SimSyn simulations are initialized and run in four simple steps:
 
  1. Connect one or multiple database tables by specifying respective database parameters.
  2. Browse for a VENSIM model and load it to SimSyn.
