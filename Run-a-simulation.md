@@ -12,7 +12,7 @@ In the example above (see Fig. 3) a model of teacher’s unemployment is loaded 
 
 The use of multiple data links is exemplified in [Neuwirth (2017)](https://github.com/simsynser/SimSyn/wiki/References).
 
-# Re-run simulations
+## Re-run simulations
 
 The output table ‘sim_out’ is overwritten by subsequent simulation runs. SimSyn prompts users to push the ‘Reset Button’ to clear outputs of a previous run. Alternatively the output table may be deleted manually in PostgreSQL using the following line in the SQL query window of pgAdmin III.
 
