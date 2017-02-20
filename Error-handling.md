@@ -12,7 +12,6 @@ Here is a list of problems observed so far:
 | 1 | Equation | temp. ^ 4 * x | (temp. ^ 4) * x | ambiguous equation |
 | 2 | Variable name | °C | Degree celsius | symbol error |
 | 3 | Equation | DELAY1(Input, 1 ) | DELAY1(Input, 1) | empty space |
-| 4 | Equation | DELAY1(A*B, 1) | DELAY1(C, 1) calculate C as A*B before | unspecified |
 
 Moreover, only a subset of the Vensim functionality can be translated to code. Check section 1.2.7 in the [PySD documentation](https://media.readthedocs.org/pdf/pysd/master/pysd.pdf) to identify supported translator functions. 
 
