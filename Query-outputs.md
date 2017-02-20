@@ -13,7 +13,7 @@ If only [TSL](https://github.com/simsynser/SimSyn/wiki/Input-data#time-series-da
 
 Rows of input and output tables are related one-to-one. For this reason the primary key (‘gid’) of the input table is also copied as a foreign key to the output table (see Fig. 4). This is intended to simplify data querying.
 
-## Query and export [TSL](https://github.com/simsynser/SimSyn/wiki/Input-data#time-series-data-links) data
+## Query and export [TSL](https://github.com/simsynser/SimSyn/wiki/Input-data#time-series-data-links) outputs
 
 To export results from PostgreSQL to a spreadsheet, select data to be exported by using an SQL statement like
 
@@ -24,6 +24,6 @@ e.g. to select the first 100 rows. Then go to File/Export on the menu bar. Outpu
 ![Fig. 5](https://github.com/simsynser/SimSyn/blob/master/images/TeacherUnemployment.bmp)
 **Fig. 5.** *Sensitivity of teacher unemployment against variations in numbers of students*
 
-
+## Query and export [SDL](https://github.com/simsynser/SimSyn/wiki/Input-data#subscripting-data-links) outputs
 
 
