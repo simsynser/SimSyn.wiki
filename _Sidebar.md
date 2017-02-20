@@ -1,7 +1,7 @@
 ###[1. Installation](https://github.com/simsynser/SimSyn/wiki/Installation)
 ###[2. Input data](https://github.com/simsynser/SimSyn/wiki/Input-data)
 ###[3. Run a simulation](https://github.com/simsynser/SimSyn/wiki/Run-a-simulation)
-###[4. Query outputs](https://github.com/simsynser/SimSyn/wiki/Interpret-and-query-outputs)
+###[4. Query outputs](https://github.com/simsynser/SimSyn/wiki/Query-outputs)
 ###[5. Error handling](https://github.com/simsynser/SimSyn/wiki/Error-handling)
 ###[6. Software performance](https://github.com/simsynser/SimSyn/wiki/Software-performance)
 ###[7. References](https://github.com/simsynser/SimSyn/wiki/References)
