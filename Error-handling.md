@@ -8,7 +8,7 @@ Parsing errors are probably the most frequently occuring problems in SimSyn. The
 Here is a list of problems observed so far:
 
 | No. | Type | Wrong | Right | Explanation |
-| - | ---- | ----- | ----- | ----------- |
+| --- | ---- | ----- | ----- | ----------- |
 | 1 | Equation | temp. ^ 4 * x | (temp. ^ 4) * x | ambiguous equation |
 | 2 | Variable name | °C | Degree celsius | symbol error |
 | 3 | Equation | DELAY1(Input, 1 ) | DELAY1(Input, 1) | empty space |
