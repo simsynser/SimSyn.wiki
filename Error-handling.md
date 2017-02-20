@@ -3,8 +3,13 @@ Please report any issues, bugs and weird or unexpected software behavior per [e-
 
 ## Parsing Errors
 
+Parsing errors are probably the most frequently occuring problems with SimSyn. The procedure of parsing Vensim models to code is pretty sensitive to typos, ambiguities in Vensim equations and models.
 
+Here is a list of problems observed so far:
+
+|Type|Wrong|Right|Explanation|
+|----|-----|-----|-----------|
 
 ## Uncaught errors
 
-Not every exception could be caught by an error message. In case of a runtime error, however, an error message is reported in a log-file which is created by the system once the application is closed. The log-file named ‘SimSyn.exe.log’ is located in the SimSynEXE folder and may give precious information on how to tackle this problem.
+Not every exception could be caught by an error message. In case of a runtime error, however, an error message is reported in a log-file which is created by the system once the application is closed. The log-file named ‘SimSyn.exe.log’ is located in the SimSynEXE folder and may help fixing problems.
