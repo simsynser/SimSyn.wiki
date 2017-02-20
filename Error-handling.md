@@ -7,7 +7,7 @@ Parsing errors are probably the most frequently occuring problems in SimSyn. The
 
 Here is a list of problems observed so far:
 
-| # | Type | Wrong | Right | Explanation |
+| No. | Type | Wrong | Right | Explanation |
 | - | ---- | ----- | ----- | ----------- |
 
 Moreover, only a subset of the Vensim functionality can be translated to code. Check section 1.2.7 in the [PySD documentation](https://media.readthedocs.org/pdf/pysd/master/pysd.pdf) to identify supported translator functions. 
