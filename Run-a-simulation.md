@@ -10,4 +10,13 @@ Once the system is setup and data is loaded to the database, SimSyn simulations 
 
 In the example above (see Fig. 3) a model of teacher’s unemployment is loaded to SimSyn. The table column ‘num’ of database table named ‘num_students’ is linked as subscript to a VENSIM model variable named students_overall. In this way, 100 simulations (one for every row in column ‘num’) were run. [Simulation outputs](https://github.com/simsynser/SimSyn/wiki/Interpret-and-query-outputs) are written to the same database. The output table name is ‘sim_out’ per default.
 
-The use of multiple data links is exemplified in [Neuwirth (2017)](https://github.com/simsynser/SimSyn/wiki/References). 
+The use of multiple data links is exemplified in [Neuwirth (2017)](https://github.com/simsynser/SimSyn/wiki/References).
+
+# Re-run simulations
+
+The output table ‘sim_out’ is overwritten by subsequent simulation runs. SimSyn prompts users to push the ‘Reset Button’ to clear outputs of a previous run. Alternatively the output table may be deleted manually in PostgreSQl using the following line in the SQL query window of pgAdmin III.
+
+DROP TABLE sim_out;
+
+In order to avoid overwriting, the export of ‘sim_out’ to file is recommended (see also [Query outputs]()).
+
