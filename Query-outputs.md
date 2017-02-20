@@ -37,7 +37,7 @@ In this example, first a column named ‘time_snapshot’ is added to table ‘s
 ![Fig. 6](https://github.com/simsynser/SimSyn/blob/master/images/SpaceTimeCube2.jpg)
 **Fig. 6.** *Time slices in a three dimensional space-time cube*
 
-After that table 'sim_out' can be exported as shapefile using [‘pgsql2shp’](http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg).
+After that, table 'sim_out' can be exported as shapefile using [‘pgsql2shp’](http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg).
 
 ![Fig. 7](https://github.com/simsynser/SimSyn/blob/master/images/CMD2.png)
 **Fig. 7.** *Export of a time slice as shapefile using pgsql12shp in the Windows command prompt*
