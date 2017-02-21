@@ -1,7 +1,7 @@
 SimSyn is in an initiale stage of development. So far little time has been spent on testing software functionality.
 Please report any issues, bugs and weird or unexpected software behavior per [e-mail](https://github.com/simsynser). I really appreciate your help.   
 
-## Parsing Errors
+## Parsing errors
 
 Parsing errors are probably the most frequently occuring problems in SimSyn. The procedure of parsing Vensim models to code is pretty sensitive to typos, ambiguities in Vensim equations and models.
 
