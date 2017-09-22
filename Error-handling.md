@@ -18,4 +18,4 @@ Moreover, only a subset of the Vensim functionality can be translated to code. C
 
 ## Uncaught errors
 
-In case of an uncaught runtime error, an error message is reported to a log-file which is created by the system once the application is closed. The log-file named ‘SimSyn.exe.log’ is located in the SimSynEXE folder and may help fixing problems. Make sure SimSynEXE is not read-only as otherwise no error log will be generated.
+In case of an uncaught runtime error, an error message is reported to a log-file which is created by the system once the application is closed. The log-file named ‘SimSyn.exe.log’ is located in the SimSynEXE folder and may help fixing problems. Make sure you have writing access to the SimSynEXE folder as otherwise no error log will be generated.
